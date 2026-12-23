@@ -10,6 +10,7 @@ Java + SQL system that analyzes student performance and gives recommendations.
 
 ## Technologies
 - Java (OOP)
+- 
 - SQL
 
 ## Author
