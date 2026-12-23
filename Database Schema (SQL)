@@ -14,3 +14,4 @@ CREATE TABLE Performance (
     TopicName VARCHAR(100),
     FOREIGN KEY (StudentID) REFERENCES Students(StudentID) -- Relational link [16]
 );
+-
